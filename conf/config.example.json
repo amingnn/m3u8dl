@@ -1,0 +1,19 @@
+{
+  "port": 19990,
+  "token": "your-secret-token",
+  "workers": 5,
+  "download_dir": "/download",
+  "default_dir": "",
+  "owner": "1000:1000",
+  "max_duration": 21600,
+  "stall_timeout": 420,
+  "retries": 1,
+  "keep_tasks": 200,
+  "dedupe": true,
+  "ytdlp_fallback": true,
+  "ytdlp_impersonate": "chrome",
+  "ytdlp_concurrent": 8,
+  "referer_map": {
+    "example-cdn.com": "https://example.com/"
+  }
+}

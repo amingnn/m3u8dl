@@ -1,0 +1,20 @@
+services:
+  m3u8dl:
+    image: python:3.12-slim
+    container_name: m3u8dl
+    hostname: m3u8dl
+    restart: unless-stopped
+    ports:
+      - "19990:19990"
+    volumes:
+      - ./:/opt/app
+      - /path/to/downloads:/download
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["/opt/app/app.py"]
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "3"

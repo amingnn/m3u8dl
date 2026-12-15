@@ -1,0 +1,21 @@
+# 本地私有配置与部署文件
+conf/config.json
+docker-compose.yml
+.env
+.env.*
+
+# 第三方二进制文件（需自行放入 bin/）
+bin/
+
+# 运行时数据与日志
+data/
+logs/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+
+# 系统与编辑器文件
+.DS_Store
+*.swp
